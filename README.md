@@ -46,8 +46,8 @@ More collaborators will be added here — you’re welcome to join us and hack t
 The platforms where we look for our next hackathon — click a badge to visit.
 
 <p align="center">
-  <a href="https://lablab.ai/">
-    <img src="https://img.shields.io/badge/LabLab.ai-Hackathon%20platform-7C4DFF?style=flat" alt="LabLab.ai" />
+  <a href="https://lablab.build/">
+    <img src="https://img.shields.io/badge/LabLab.build-Hackathon%20platform-7C4DFF?style=flat" alt="LabLab.build" />
   </a>
   <a href="https://devpost.com/">
     <img src="https://img.shields.io/badge/Devpost-Hackathon%20platform-FF6B35?style=flat" alt="Devpost" />
@@ -55,11 +55,15 @@ The platforms where we look for our next hackathon — click a badge to visit.
   <a href="https://taikai.network/">
     <img src="https://img.shields.io/badge/TAIKAI-Hackathon%20platform-00C48C?style=flat" alt="TAIKAI" />
   </a>
+  <a href="https://huggingface.co/">
+    <img src="https://img.shields.io/badge/Hugging%20Face-AI%20community-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  </a>
 </p>
 
-- 🤖 LabLab.ai | [lablab.ai](https://lablab.ai/)
+- 🤖 LabLab.build | [lablab.build](https://lablab.build/)
 - 🛠️ Devpost | [devpost.com](https://devpost.com/)
 - 🌐 TAIKAI | [taikai.network](https://taikai.network/)
+- 🤗 Hugging Face | [huggingface.co](https://huggingface.co/)
 
 This list is still open — more hackathon fields will be added as we explore them.
 
