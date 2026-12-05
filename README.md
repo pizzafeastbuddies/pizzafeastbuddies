@@ -30,12 +30,12 @@
 - 🍕 Pizza is our metaphor for bringing something to the table—not a food fandom
 
 ### 🔑 Ownership & how this account is used
-This official team account is fully owned by **William Leong** ([@memostudycode](https://github.com/memostudycode)) **|** **Abhishek** ([@MrCrazyGuyx](https://github.com/MrCrazyGuyx)).
+This official team account is owned and mainly used by **William Leong** ([@memostudycode](https://github.com/memostudycode)). **Abhishek** ([@MrCrazyGuyx](https://github.com/MrCrazyGuyx)) is listed as a team member.
 
-- 👑 **William Leong** ([@memostudycode](https://github.com/memostudycode)) — core founder
-- 🤝 **Abhishek** ([@MrCrazyGuyx](https://github.com/MrCrazyGuyx)) — co-founder
+- 👑 **William Leong** ([@memostudycode](https://github.com/memostudycode)) — account owner and main user
+- 🤝 **Abhishek** ([@MrCrazyGuyx](https://github.com/MrCrazyGuyx)) — developer with two GitHub accounts who rarely uses this one
 
-They founded it as a shared team account. When there’s a hackathon collaboration, both of them—or either one of them—use this account as the team account, and participating accounts are added on as contributors.
+Abhishek agreed that William should own and manage this account. The account may still be used for shared hackathon work, and participating accounts can be added as contributors.
 
 ### 🧑‍🤝‍🧑 Latest collaborators zone
 Hacking with us right now: [@memostudycode](https://github.com/memostudycode) | [@MrCrazyGuyx](https://github.com/MrCrazyGuyx) | [@jaygur9977](https://github.com/jaygur9977) | [@codewithsami1234](https://github.com/codewithsami1234)
